@@ -1,6 +1,15 @@
 {
  "days": [
   {
+   "date": "2026-12-13",
+   "counts": {
+    "models": 4,
+    "news": 4,
+    "papers": 3
+   },
+   "headline": ""
+  },
+  {
    "date": "2026-12-12",
    "counts": {
     "news": 17,
@@ -367,5 +376,5 @@
    "headline": ""
   }
  ],
- "updated_at": "2026-12-12T15:56:51+00:00"
+ "updated_at": "2026-12-13T14:53:28+00:00"
 }
