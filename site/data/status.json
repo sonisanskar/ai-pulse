@@ -1,46 +1,46 @@
 {
- "generated_at": "2026-12-24T07:45:30+00:00",
+ "generated_at": "2026-12-25T07:57:18+00:00",
  "sources": {
   "hf_papers": {
    "ok": true,
    "count": 30,
-   "ms": 425
+   "ms": 155
   },
   "arxiv": {
    "ok": true,
    "count": 20,
-   "ms": 1449
+   "ms": 3165
   },
   "rss": {
    "ok": true,
-   "count": 29,
-   "ms": 2227
+   "count": 30,
+   "ms": 4332
   },
   "anthropic": {
    "ok": true,
    "count": 6,
-   "ms": 871
+   "ms": 161
   },
   "hackernews": {
    "ok": true,
-   "count": 15,
-   "ms": 943
+   "count": 5,
+   "ms": 1168
   },
   "reddit": {
    "ok": false,
    "count": 0,
-   "ms": 66422,
+   "ms": 66521,
    "error": "RuntimeError: r/MachineLearning: HTTP 404; r/LocalLLaMA: HTTP 404"
   },
   "hf_hub": {
    "ok": true,
    "count": 31,
-   "ms": 543
+   "ms": 368
   },
   "github": {
    "ok": true,
    "count": 15,
-   "ms": 2936
+   "ms": 3878
   }
  },
  "llm": {
@@ -49,7 +49,7 @@
  },
  "counts": {
   "papers": 49,
-  "news": 20,
-  "models": 7
+  "news": 9,
+  "models": 4
  }
 }
