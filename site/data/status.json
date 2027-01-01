@@ -1,46 +1,46 @@
 {
- "generated_at": "2026-12-31T08:25:47+00:00",
+ "generated_at": "2027-01-01T08:48:37+00:00",
  "sources": {
   "hf_papers": {
    "ok": true,
    "count": 30,
-   "ms": 105
+   "ms": 274
   },
   "arxiv": {
    "ok": true,
    "count": 20,
-   "ms": 1734
+   "ms": 1335
   },
   "rss": {
    "ok": true,
-   "count": 12,
-   "ms": 2856
+   "count": 13,
+   "ms": 2121
   },
   "anthropic": {
    "ok": true,
    "count": 6,
-   "ms": 337
+   "ms": 550
   },
   "hackernews": {
    "ok": true,
-   "count": 9,
-   "ms": 1048
+   "count": 15,
+   "ms": 808
   },
   "reddit": {
    "ok": false,
    "count": 0,
-   "ms": 26123,
+   "ms": 26364,
    "error": "RuntimeError: r/MachineLearning: HTTP 404; r/LocalLLaMA: HTTP 404"
   },
   "hf_hub": {
    "ok": true,
    "count": 31,
-   "ms": 112
+   "ms": 415
   },
   "github": {
    "ok": true,
    "count": 15,
-   "ms": 3189
+   "ms": 2679
   }
  },
  "llm": {
@@ -48,8 +48,8 @@
   "error": "no LLM provider configured (set GROQ_API_KEY, OPENROUTER_API_KEY or OLLAMA_MODEL)"
  },
  "counts": {
-  "papers": 48,
-  "news": 13,
-  "models": 7
+  "papers": 49,
+  "news": 20,
+  "models": 9
  }
 }
