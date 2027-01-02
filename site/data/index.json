@@ -1,6 +1,15 @@
 {
  "days": [
   {
+   "date": "2027-01-02",
+   "counts": {
+    "papers": 15,
+    "news": 9,
+    "models": 8
+   },
+   "headline": ""
+  },
+  {
    "date": "2027-01-01",
    "counts": {
     "papers": 49,
@@ -546,5 +555,5 @@
    "headline": ""
   }
  ],
- "updated_at": "2027-01-01T08:48:37+00:00"
+ "updated_at": "2027-01-02T08:13:12+00:00"
 }
